@@ -1,0 +1,15 @@
+base.html (students/templates/students/base.html)
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+</head>
+<body>
+    <h1>Student Management System</h1>
+    <a href="{% url 'student_list' %}">Home</a> |
+    <a href="{% url 'student_create' %}">Add Student</a>
+    <hr>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>
